@@ -5,7 +5,7 @@ Twitter: [https://twitter.com/beatrizaalvesa](https://twitter.com/beatrizaalvesa
 About.me:[https://about.me/beatrizaalvesa](https://about.me/beatrizaalvesa) <br/>
 Google Plus:[https://plus.google.com/collection/07llEE?hl=pt_BR](https://plus.google.com/collection/07llEE?hl=pt_BR) <br/>
 Youtube:[https://www.youtube.com/watch?v=X4XC1eaZbyc](https://www.youtube.com/watch?v=X4XC1eaZbyc) <br/>
-Github: [LINK](LINK)<br/>
-Tumblr: [LINK](LINK)<br/>
-Flickr: [LINK](LINK)<br/>
-Pintrest:[LINK](LINK) <br/>	
+Github: [https://github.com/beatrizaalvesa/Lift-Make/wiki/Contatos](https://github.com/beatrizaalvesa/Lift-Make/wiki/Contatos)<br/>
+Tumblr: [https://beatrizaalvesa.tumblr.com/](https://beatrizaalvesa.tumblr.com/)<br/>
+Flickr: [https://www.flickr.com/photos/151559132@N06/37158546236/in/dateposted-public/](https://www.flickr.com/photos/151559132@N06/37158546236/in/dateposted-public/)<br/>
+Pintrest:[https://br.pinterest.com/pin/757238124818039439/](https://br.pinterest.com/pin/757238124818039439/)<br/>	
